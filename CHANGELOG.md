@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/OscillateLabsLLC/ovos-tts-plugin-audio8/compare/ovos-tts-plugin-audio8-v0.2.0...ovos-tts-plugin-audio8-v0.2.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** require Python 3.11 and bump filelock to 4.x ([cb4d95e](https://github.com/OscillateLabsLLC/ovos-tts-plugin-audio8/commit/cb4d95eb6948f13fd6d4fa12dfaf45751465d7ab))
+* **deps:** require Python 3.11 and bump filelock to 4.x (CVE fixes) ([d1eabea](https://github.com/OscillateLabsLLC/ovos-tts-plugin-audio8/commit/d1eabeaf3b6739ddd2705985aeaa9bd859cb649d))
+
 ## [0.2.0](https://github.com/OscillateLabsLLC/ovos-tts-plugin-audio8/compare/ovos-tts-plugin-audio8-v0.1.0...ovos-tts-plugin-audio8-v0.2.0) (2026-10-29)
 
 
