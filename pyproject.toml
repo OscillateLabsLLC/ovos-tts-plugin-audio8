@@ -7,7 +7,7 @@ name = "ovos-tts-plugin-audio8"
 description = "OVOS TTS plugin for Audio8 TTS — 0.6B DualAR TTS with one-shot voice cloning"
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Mike Gray/Oscillate Labs", email = "mike@oscillatelabs.net" },
 ]
@@ -68,7 +68,7 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 119
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
